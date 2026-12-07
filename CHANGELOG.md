@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [5.12] - 2026-12-06
+
+### Updated
+
+- Updated to TDS 5.12.
+
 ## [5.11] - 2026-11-19
 
 ### Updated
@@ -140,7 +146,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 ### Added
 - 4.6.10 release of the Unidata TDS wrapped in a Docker container
 
-[Unreleased]: https://github.com/Unidata/thredds-docker/compare/v5.11...HEAD
+[Unreleased]: https://github.com/Unidata/thredds-docker/compare/v5.12...HEAD
+[5.12]: https://github.com/Unidata/thredds-docker/compare/v5.11...v5.12
 [5.11]: https://github.com/Unidata/thredds-docker/compare/v5.10...v5.11
 [5.10]: https://github.com/Unidata/thredds-docker/compare/v5.9...v5.10
 [5.9]: https://github.com/Unidata/thredds-docker/compare/v5.8...v5.9
